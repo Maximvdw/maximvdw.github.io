@@ -2051,6 +2051,19 @@
             </Project>
             
             <Project>
+                <Title>MCDashboard</Title>
+                <Date>
+                    <StartDate>
+                        <hr:FormattedDateTime>2026-11-01</hr:FormattedDateTime>
+                    </StartDate>
+                    
+                    <Ongoing>true</Ongoing>
+                </Date>
+                <Description>MCDashboard is a complete mobile monitoring platform for Minecraft servers, combining a server plugin, a web portal and native Android and iOS apps with live dashboards, maps, charts and home-screen widgets.</Description>
+                <Link>https://mcdashboard.org</Link>
+            </Project>
+            
+            <Project>
                 <Title>OpenHPS: An Open-Source Hybrid Positioning System</Title>
                 <Date>
                     <StartDate>
