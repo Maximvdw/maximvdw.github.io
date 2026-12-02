@@ -131,6 +131,11 @@ export default async function (el) {
 		usePolling: true,
 		interval: 500,
 	});
+
+    el.setServerOptions({
+        host: "0.0.0.0",
+        showAllHosts: true,
+    });
     
     el.setBrowserSyncConfig({
         callbacks: {
