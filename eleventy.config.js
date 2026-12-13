@@ -317,6 +317,10 @@ async function configureFilters(el) {
         return Math.min.apply(null, numbers);
     });
 
+    el.addFilter("startswith", (value, prefix) => {
+        return typeof value === "string" && value.startsWith(prefix);
+    });
+
     el.addFilter('urlmatch', function(array, value) {
         return array.filter(item => item['url'].startsWith(value));
     });

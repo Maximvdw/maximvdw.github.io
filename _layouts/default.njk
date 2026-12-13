@@ -12,27 +12,16 @@
 
     {% include "footer.njk" %}
 
-    <!-- Site-wide BreadcrumbList (JSON-LD) - excluded on homepage -->
-    {% if url != '/' and url != '/about/' %}
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://maximvdw.be/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "{{ title }}"
-        }
-      ]
-    }
-    </script>
+    <!-- Site-wide BreadcrumbList (JSON-LD), path-aware; excluded on homepage and about -->
+    {% if page.url != '/' and page.url != '/about/' %}
+    {% set bcItems = [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://maximvdw.be/" }] %}
+    {% if page.url | startswith('/portfolio/') %}{% set bcItems = bcItems | push({ "@type": "ListItem", "position": bcItems | length + 1, "name": "Portfolio", "item": "https://maximvdw.be/portfolio/" }) %}{% endif %}
+    {% if page.url | startswith('/posts/') %}{% set bcItems = bcItems | push({ "@type": "ListItem", "position": bcItems | length + 1, "name": "Blog", "item": "https://maximvdw.be/posts/" }) %}{% endif %}
+    {% if page.url | startswith('/publications/') %}{% set bcItems = bcItems | push({ "@type": "ListItem", "position": bcItems | length + 1, "name": "Publications", "item": "https://maximvdw.be/publications/" }) %}{% endif %}
+    {% if page.url | startswith('/presentations/') %}{% set bcItems = bcItems | push({ "@type": "ListItem", "position": bcItems | length + 1, "name": "Presentations", "item": "https://maximvdw.be/presentations/" }) %}{% endif %}
+    {% set bcItems = bcItems | push({ "@type": "ListItem", "position": bcItems | length + 1, "name": title }) %}
+    {% set bc = { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": bcItems } %}
+    <script type="application/ld+json">{{ bc | dump | safe }}</script>
     {% endif %}
   </body>
 </html>

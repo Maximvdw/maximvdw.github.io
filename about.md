@@ -1,6 +1,7 @@
 ---
 layout: about.njk
 title: "About me"
+excerpt: "Biography of Maxim Van de Wynckel: researcher and tech lead at Vrije Universiteit Brussel, working on indoor positioning, interoperability, linked data and personal data vaults."
 profile_image: /images/profile/maxim.png
 eleventyNavigation:
   key: About me

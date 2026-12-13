@@ -2,6 +2,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Allow Google Discover (and other platforms) to show large preview images -->
+    <meta name="robots" content="max-image-preview:large">
 
     {% seo "" %}
 
@@ -12,9 +14,18 @@
         <meta name="keywords" content="maxim van de wynckel, researcher, indoor positioning, navigation systems, interoperability, linked data, semantic web, location-based services">
     {% endif %}
 
-    <!-- Language alternates (hreflang) -->
-    <link rel="alternate" hreflang="en" href="https://maximvdw.be/">
-    <link rel="alternate" hreflang="x-default" href="https://maximvdw.be/">
+    <!-- Language alternates: only for publications that have language variants
+         (the site itself is single-language English; wrong sitewide hreflang
+         pointing at the homepage was removed) -->
+    {% set altGroup = collections.publications_groups | findGroup(page.url) %}
+    {% if altGroup and altGroup.group.variants | length > 0 %}
+    {% set primaryHref = altGroup.group.primary.url | url | absoluteUrl('https://maximvdw.be') %}
+    <link rel="alternate" hreflang="{{ altGroup.group.primary.data.lang or 'en' }}" href="{{ primaryHref }}">
+    {% for variant in altGroup.group.variants %}
+    <link rel="alternate" hreflang="{{ variant.data.lang }}" href="{{ variant.url | url | absoluteUrl('https://maximvdw.be') }}">
+    {% endfor %}
+    <link rel="alternate" hreflang="x-default" href="{{ primaryHref }}">
+    {% endif %}
 
     <!-- Resource hints for third-party CDNs -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -40,7 +51,7 @@
     <meta name="theme-color" content="#284cb5">
 
     <!-- Homepage Person Schema (JSON-LD) -->
-    {% if url == '/' or url == '/about/' %}
+    {% if page.url == '/' or page.url == '/about/' %}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",

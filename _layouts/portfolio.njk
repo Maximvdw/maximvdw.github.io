@@ -28,43 +28,16 @@ layout: default.njk
     </div>
 </div>
 
-<!-- Project Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
+<!-- Project Structured Data (JSON-LD, built as an object and dumped so it is always valid JSON) -->
+{% set ld = {
   "@context": "https://schema.org",
-  "@type": "{% if github or website %}SoftwareApplication{% else %}CreativeWork{% endif %}",
-  "name": "{{ title }}",
-  {% if excerpt %}"description": "{{ excerpt | replace('&rsquo;', "'") | truncate(200) }}",{% endif %}
-  {% if start %}"dateCreated": "{{ start }}",{% endif %}
-  {% if ongoing %}"status": "ActiveProject",{% endif %}
-  {% if website or github %}"url": "{{ website | default('') }}"{% endif %},
-  {% if github %}"sameAs": ["{{ github }}"]{% endif %}
-}
-</script>
-
-<!-- BreadcrumbList Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://maximvdw.be/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Portfolio",
-      "item": "https://maximvdw.be/portfolio/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "{{ title }}"
-    }
-  ]
-}
-</script>
+  "@type": "SoftwareApplication" if (website or github) else "CreativeWork",
+  "name": title,
+  "description": (excerpt or title) | truncate(200)
+} %}
+{% if start %}{% set ld = ld | merge({ "dateCreated": start | htmlDateString }) %}{% endif %}
+{% if ongoing %}{% set ld = ld | merge({ "status": "ActiveProject" }) %}{% endif %}
+{% if website %}{% set ld = ld | merge({ "url": website }) %}{% endif %}
+{% if github %}{% set ld = ld | merge({ "sameAs": [github] }) %}{% endif %}
+<script type="application/ld+json">{{ ld | dump | safe }}</script>
+{# BreadcrumbList is emitted once, path-aware, by default.njk #}
