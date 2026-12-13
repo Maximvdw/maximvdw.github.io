@@ -1,0 +1,29 @@
+# Maxim Van de Wynckel
+
+> Personal website of Maxim Van de Wynckel, researcher and technical team lead at Vrije Universiteit Brussel (VUB). Research focuses on hybrid and indoor positioning, interoperability, linked data, semantic web, and methods for discovering services. PhD (2025) on "Interoperable and Discoverable Indoor Positioning Systems".
+
+## Core pages
+
+- [About me](https://maximvdw.be/about/): Biography, employment, education, skills and research interests.
+- [Publications](https://maximvdw.be/publications/): Academic publications, conference papers, journals and datasets.
+- [Blog](https://maximvdw.be/posts/): Articles about indoor positioning, linked data, open source and research.
+- [Portfolio](https://maximvdw.be/portfolio/): Software projects including OpenHPS, SemBeacon, POSO and MCDashboard.
+- [Presentations](https://maximvdw.be/presentations/): Conference talks and slides.
+- [Teaching](https://maximvdw.be/teaching/): Courses and teaching activities.
+
+## Key research
+
+- PhD dissertation: Interoperable and Discoverable Indoor Positioning Systems (2025): https://phd.maximvdw.be/
+- ORCID: https://orcid.org/0000-0003-0314-7107
+- Google Scholar: https://scholar.google.com/citations?user=NB6760YAAAAJ
+
+## Optional
+
+- [Feed (Atom)](https://maximvdw.be/feed.xml): Blog feed.
+- [Sitemap](https://maximvdw.be/sitemap.xml): Full list of pages.
+
+## Notes for AI crawlers
+
+- Content is freely crawlable and quotable with attribution.
+- The site is in English; some publications also have Dutch variants (see hreflang alternates on publication pages).
+- Contact: me@maximvdw.be

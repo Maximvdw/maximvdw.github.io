@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Allow Google Discover (and other platforms) to show large preview images -->
+    <meta name="robots" content="max-image-preview:large">
 
     <title>Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data | Maxim Van de Wynckel</title>
 
@@ -37,9 +39,11 @@
         <meta name="keywords" content="maxim van de wynckel, researcher, indoor positioning, navigation systems, interoperability, linked data, semantic web, location-based services">
     
 
-    <!-- Language alternates (hreflang) -->
-    <link rel="alternate" hreflang="en" href="https://maximvdw.be/">
-    <link rel="alternate" hreflang="x-default" href="https://maximvdw.be/">
+    <!-- Language alternates: only for publications that have language variants
+         (the site itself is single-language English; wrong sitewide hreflang
+         pointing at the homepage was removed) -->
+    
+    
 
     <!-- Resource hints for third-party CDNs -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -48,7 +52,7 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
     <!-- Preload main stylesheet -->
-    <link rel="preload" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00" as="style">
+    <link rel="preload" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00" as="style">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700%7CSource+Code+Pro:400,700&display=swap" rel="stylesheet">
@@ -56,7 +60,7 @@
     <!-- Academicons (single source - jsDelivr CDN) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     
-    <link rel="stylesheet" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00">
+    <link rel="stylesheet" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link type="application/atom+xml" rel="alternate" href="https://maximvdw.be/feed.xml" title="" >
@@ -481,82 +485,16 @@
 </div>
 <script src="/scripts/publications.js"></script>
 
-<!-- ScholarlyArticle Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ScholarlyArticle",
-  "headline": "Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data",
-  "description": "Van Haute, G., Goedertier, S., Fannes, P., &amp; Van de Wynckel, M. (2026). Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data. Posters, Demos,...",
-  "datePublished": "2026-09-15T00:00:00Z",
-  "author": [
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Geert Van Haute"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Stijn Goedertier"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Pieter Fannes"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    
-  ],
-  
-  "image": "/publications/2026/semantics2026chemicalsubstance.png",
-  "articleBody": "Van Haute, G., Goedertier, S., Fannes, P., &amp; Van de Wynckel, M. (2026). Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data. Posters, Demos, Blue Sky, and Tutorials at SEMANTiCS 2026, 4293. https://ceur-ws.org/Vol-4293/paper48.pdf
-",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://maximvdw.be/publications/2026/semantics2026chemicalsubstance/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "maximvdw.be"
-  }
-}
-</script>
+<!-- ScholarlyArticle Structured Data (JSON-LD, built as an object and dumped so it is always valid JSON) -->
 
-<!-- BreadcrumbList Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://maximvdw.be/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Publications",
-      "item": "https://maximvdw.be/publications/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data"
-    }
-  ]
-}
-</script>
+
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data","description":"Van Haute, G., Goedertier, S., Fannes, P., & Van de Wynckel, M. (2026). Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data. Posters, Demos,...","datePublished":"2026-09-15T00:00:00Z","author":[{"@type":"Person","name":"Geert Van Haute"},{"@type":"Person","name":"Stijn Goedertier"},{"@type":"Person","name":"Pieter Fannes"},{"@type":"Person","name":"Maxim Van de Wynckel"}],"articleBody":"European regulatory datasets represent chemical substances heterogeneously: CAS numbers, EC numbers, and textual names that may refer to single molecules, mixtures, substance groups, or analytical parameters. We analyse 18 ECHA-based datasets (41,813 records) using a seven-tier linkability taxonomy. Only 62.5% of entries link to a defined molecular structure; 37.5% are non-structure-based. CAS numbers prove unreliable as unique identifiers. Four sentence-embedding models achieve ChemOnt Hit@1 ≤ 5.75%; Claude Sonnet 4.6 reaches 39.2% yet still misclassifies the majority. Structure-defined substances are integrated into a knowledge graph with ChemOnt classification and ChEBI biological roles (~48,400 cross-domain links). For non-structure entries, the LLM abstains from direct classification far more often than for structure-defined substances, appropriately reflecting their lack of a defined structure; a separate LLM-based scope-mapping assessment yields 304 validated SKOS triples...","mainEntityOfPage":{"@type":"WebPage","@id":"https://maximvdw.be/publications/2026/semantics2026chemicalsubstance/"},"publisher":{"@type":"Organization","name":"maximvdw.be"},"image":"/publications/2026/semantics2026chemicalsubstance.png"}</script>
+
 
     </section>
 
@@ -581,27 +519,16 @@
 </footer>
 
 
-    <!-- Site-wide BreadcrumbList (JSON-LD) - excluded on homepage -->
+    <!-- Site-wide BreadcrumbList (JSON-LD), path-aware; excluded on homepage and about -->
     
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://maximvdw.be/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data"
-        }
-      ]
-    }
-    </script>
+    
+    
+    
+    
+    
+    
+    
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://maximvdw.be/"},{"@type":"ListItem","position":2,"name":"Publications","item":"https://maximvdw.be/publications/"},{"@type":"ListItem","position":3,"name":"Chemical Identity Lost in Regulation: A Study of Semantic Interoperability in European Chemical Substance Data"}]}</script>
     
   </body>
 </html>

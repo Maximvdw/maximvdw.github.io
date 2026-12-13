@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Allow Google Discover (and other platforms) to show large preview images -->
+    <meta name="robots" content="max-image-preview:large">
 
     <title>Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data | Maxim Van de Wynckel</title>
 
@@ -37,9 +39,11 @@
         <meta name="keywords" content="maxim van de wynckel, researcher, indoor positioning, navigation systems, interoperability, linked data, semantic web, location-based services">
     
 
-    <!-- Language alternates (hreflang) -->
-    <link rel="alternate" hreflang="en" href="https://maximvdw.be/">
-    <link rel="alternate" hreflang="x-default" href="https://maximvdw.be/">
+    <!-- Language alternates: only for publications that have language variants
+         (the site itself is single-language English; wrong sitewide hreflang
+         pointing at the homepage was removed) -->
+    
+    
 
     <!-- Resource hints for third-party CDNs -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -48,7 +52,7 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
     <!-- Preload main stylesheet -->
-    <link rel="preload" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00" as="style">
+    <link rel="preload" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00" as="style">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700%7CSource+Code+Pro:400,700&display=swap" rel="stylesheet">
@@ -56,7 +60,7 @@
     <!-- Academicons (single source - jsDelivr CDN) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     
-    <link rel="stylesheet" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00">
+    <link rel="stylesheet" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link type="application/atom+xml" rel="alternate" href="https://maximvdw.be/feed.xml" title="" >
@@ -473,77 +477,16 @@
 </div>
 <script src="/scripts/publications.js"></script>
 
-<!-- ScholarlyArticle Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ScholarlyArticle",
-  "headline": "Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data",
-  "description": "Malaise, Y., Van de Wynckel, M., &amp; Signer, B. (2024). Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data. Proceedings of the 2nd Solid Symposium...",
-  "datePublished": "2024-05-19T00:00:00Z",
-  "author": [
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Yoshi Malaise"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Beat Signer"
-    }
-    
-  ],
-  
-  "image": "/publications/2024/sosy2024yoshi.png",
-  "articleBody": "Malaise, Y., Van de Wynckel, M., &amp; Signer, B. (2024). Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data. Proceedings of the 2nd Solid Symposium (SoSy’24), 3947. https://ceur-ws.org/Vol-3947/short3.pdf
-",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://maximvdw.be/publications/2024/sosy2024yoshi/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "maximvdw.be"
-  }
-}
-</script>
+<!-- ScholarlyArticle Structured Data (JSON-LD, built as an object and dumped so it is always valid JSON) -->
 
-<!-- BreadcrumbList Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://maximvdw.be/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Publications",
-      "item": "https://maximvdw.be/publications/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data"
-    }
-  ]
-}
-</script>
+
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data","description":"Malaise, Y., Van de Wynckel, M., & Signer, B. (2024). Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data. Proceedings of the 2nd Solid Symposium...","datePublished":"2024-05-19T00:00:00Z","author":[{"@type":"Person","name":"Yoshi Malaise"},{"@type":"Person","name":"Maxim Van de Wynckel"},{"@type":"Person","name":"Beat Signer"}],"articleBody":"The use of recommendation engines to personalise students’ learning experiences can be beneficial by providing them with exercises tailored to their knowledge. However, the use of these systems often comes at a cost. Most learning or tutoring systems require the data to be stored locally within a proprietary database, limiting learners’ freedom as they move across different systems during their learning journey. In addition, these systems might potentially cause additional stress, as the learner might feel observed without knowing who has access to their learning progress and performance data. We propose a solution to this problem by decentralising learning progress and performance data in user-owned Solid Pods. We outline the proposed solution by describing how it might be applied to an existing environment for programming education that already includes research on how to align difficulty levels of exercises across different systems.","mainEntityOfPage":{"@type":"WebPage","@id":"https://maximvdw.be/publications/2024/sosy2024yoshi/"},"publisher":{"@type":"Organization","name":"maximvdw.be"},"image":"/publications/2024/sosy2024yoshi.png"}</script>
+
 
     </section>
 
@@ -568,27 +511,16 @@
 </footer>
 
 
-    <!-- Site-wide BreadcrumbList (JSON-LD) - excluded on homepage -->
+    <!-- Site-wide BreadcrumbList (JSON-LD), path-aware; excluded on homepage and about -->
     
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://maximvdw.be/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data"
-        }
-      ]
-    }
-    </script>
+    
+    
+    
+    
+    
+    
+    
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://maximvdw.be/"},{"@type":"ListItem","position":2,"name":"Publications","item":"https://maximvdw.be/publications/"},{"@type":"ListItem","position":3,"name":"Towards Distributed Intelligent Tutoring Systems Based on User-owned Progress and Performance Data"}]}</script>
     
   </body>
 </html>

@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Allow Google Discover (and other platforms) to show large preview images -->
+    <meta name="robots" content="max-image-preview:large">
 
     <title>POSO: A Generic Positioning System Ontology | Maxim Van de Wynckel</title>
 
@@ -37,9 +39,11 @@
         <meta name="keywords" content="maxim van de wynckel, researcher, indoor positioning, navigation systems, interoperability, linked data, semantic web, location-based services">
     
 
-    <!-- Language alternates (hreflang) -->
-    <link rel="alternate" hreflang="en" href="https://maximvdw.be/">
-    <link rel="alternate" hreflang="x-default" href="https://maximvdw.be/">
+    <!-- Language alternates: only for publications that have language variants
+         (the site itself is single-language English; wrong sitewide hreflang
+         pointing at the homepage was removed) -->
+    
+    
 
     <!-- Resource hints for third-party CDNs -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -48,7 +52,7 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
     <!-- Preload main stylesheet -->
-    <link rel="preload" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00" as="style">
+    <link rel="preload" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00" as="style">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700%7CSource+Code+Pro:400,700&display=swap" rel="stylesheet">
@@ -56,7 +60,7 @@
     <!-- Academicons (single source - jsDelivr CDN) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     
-    <link rel="stylesheet" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00">
+    <link rel="stylesheet" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link type="application/atom+xml" rel="alternate" href="https://maximvdw.be/feed.xml" title="" >
@@ -477,73 +481,16 @@ presented POSO ontology</p>
 </div>
 <script src="/scripts/publications.js"></script>
 
-<!-- ScholarlyArticle Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ScholarlyArticle",
-  "headline": "POSO: A Generic Positioning System Ontology",
-  "description": "Van de Wynckel, M., &amp; Signer, B. (2022). POSO: A Generic Positioning System Ontology. The Semantic Web – ISWC 2022, 231–247. https://doi.org/10.1007/978-3-031-19433-7_14
-",
-  "datePublished": "2022-10-23T00:00:00Z",
-  "author": [
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Beat Signer"
-    }
-    
-  ],
-  
-  "image": "/publications/2022/iswc2022.png",
-  "articleBody": "Van de Wynckel, M., &amp; Signer, B. (2022). POSO: A Generic Positioning System Ontology. The Semantic Web – ISWC 2022, 231–247. https://doi.org/10.1007/978-3-031-19433-7_14
-",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://maximvdw.be/publications/2022/iswc2022/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "maximvdw.be"
-  }
-}
-</script>
+<!-- ScholarlyArticle Structured Data (JSON-LD, built as an object and dumped so it is always valid JSON) -->
 
-<!-- BreadcrumbList Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://maximvdw.be/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Publications",
-      "item": "https://maximvdw.be/publications/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "POSO: A Generic Positioning System Ontology"
-    }
-  ]
-}
-</script>
+
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"POSO: A Generic Positioning System Ontology","description":"Van de Wynckel, M., & Signer, B. (2022). POSO: A Generic Positioning System Ontology. The Semantic Web – ISWC 2022, 231–247. https://doi.org/10.1007/978-3-031-19433-7_14\n","datePublished":"2022-10-23T00:00:00Z","author":[{"@type":"Person","name":"Maxim Van de Wynckel"},{"@type":"Person","name":"Beat Signer"}],"articleBody":"While satellite-based positioning systems are mainly used in outdoor environments, various other positioning techniques exist for different domains and use cases, including indoor or underground settings. The representation of spatial data via semantic linked data is well addressed by existing spatial ontologies. However, there is a primary focus on location data with its specific geographical context, but a lack of solutions for describing the different types of data generated by a positioning system and the used sampling techniques to obtain the data. In this paper we introduce a new generic Positioning System Ontology (POSO) that is built on top of the Semantic Sensor Network (SSN) and Sensor, Observation, Sample, and Actuator (SOSA) ontologies. With POSO, we provide missing concepts needed for describing a positioning system and its output with known positioning algorithms and techniques in mind. Thereby, we enable the improvement of hybrid positioning systems making use of...","mainEntityOfPage":{"@type":"WebPage","@id":"https://maximvdw.be/publications/2022/iswc2022/"},"publisher":{"@type":"Organization","name":"maximvdw.be"},"image":"/publications/2022/iswc2022.png"}</script>
+
 
     </section>
 
@@ -568,27 +515,16 @@ presented POSO ontology</p>
 </footer>
 
 
-    <!-- Site-wide BreadcrumbList (JSON-LD) - excluded on homepage -->
+    <!-- Site-wide BreadcrumbList (JSON-LD), path-aware; excluded on homepage and about -->
     
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://maximvdw.be/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "POSO: A Generic Positioning System Ontology"
-        }
-      ]
-    }
-    </script>
+    
+    
+    
+    
+    
+    
+    
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://maximvdw.be/"},{"@type":"ListItem","position":2,"name":"Publications","item":"https://maximvdw.be/publications/"},{"@type":"ListItem","position":3,"name":"POSO: A Generic Positioning System Ontology"}]}</script>
     
   </body>
 </html>

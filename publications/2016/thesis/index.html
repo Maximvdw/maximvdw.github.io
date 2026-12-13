@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Allow Google Discover (and other platforms) to show large preview images -->
+    <meta name="robots" content="max-image-preview:large">
 
     <title>Bachelor thesis: eID IO - Applicatie besturing | Maxim Van de Wynckel</title>
 
@@ -34,9 +36,11 @@
         <meta name="keywords" content="maxim van de wynckel, researcher, indoor positioning, navigation systems, interoperability, linked data, semantic web, location-based services">
     
 
-    <!-- Language alternates (hreflang) -->
-    <link rel="alternate" hreflang="en" href="https://maximvdw.be/">
-    <link rel="alternate" hreflang="x-default" href="https://maximvdw.be/">
+    <!-- Language alternates: only for publications that have language variants
+         (the site itself is single-language English; wrong sitewide hreflang
+         pointing at the homepage was removed) -->
+    
+    
 
     <!-- Resource hints for third-party CDNs -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -45,7 +49,7 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
     <!-- Preload main stylesheet -->
-    <link rel="preload" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00" as="style">
+    <link rel="preload" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00" as="style">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700%7CSource+Code+Pro:400,700&display=swap" rel="stylesheet">
@@ -53,7 +57,7 @@
     <!-- Academicons (single source - jsDelivr CDN) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     
-    <link rel="stylesheet" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00">
+    <link rel="stylesheet" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link type="application/atom+xml" rel="alternate" href="https://maximvdw.be/feed.xml" title="" >
@@ -660,61 +664,16 @@
 </div>
 <script src="/scripts/publications.js"></script>
 
-<!-- ScholarlyArticle Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ScholarlyArticle",
-  "headline": "Bachelor thesis: eID IO - Applicatie besturing",
-  "description": "My bachelor thesis was to provide remote actions for eID authentication. It was awarded the best thesis of the class of 2016.",
-  "datePublished": "2016-06-23T00:00:00Z",
-  "author": [
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    
-  ],
-  "award": "Best Bachelor Thesis (Erasmushogeschool Brussel)",
-  "image": "/publications/2016/thesis.png",
-  "articleBody": "My bachelor thesis was to provide remote actions for eID authentication. It was awarded the best thesis of the class of 2016.",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://maximvdw.be/publications/2016/thesis/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "maximvdw.be"
-  }
-}
-</script>
+<!-- ScholarlyArticle Structured Data (JSON-LD, built as an object and dumped so it is always valid JSON) -->
 
-<!-- BreadcrumbList Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://maximvdw.be/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Publications",
-      "item": "https://maximvdw.be/publications/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Bachelor thesis: eID IO - Applicatie besturing"
-    }
-  ]
-}
-</script>
+
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Bachelor thesis: eID IO - Applicatie besturing","description":"My bachelor thesis was to provide remote actions for eID authentication. It was awarded the best thesis of the class of 2016.","datePublished":"2016-06-23T00:00:00Z","author":[{"@type":"Person","name":"Maxim Van de Wynckel","url":"https://maximvdw.be/about/"}],"articleBody":"My assignment was to continue working on the existing backend code and card reader software. The objective was to ensure that a company or private residence door or gate can be opened via an iOS and/or Android device. Additionally, a notification must be sent to the linked mobile devices of the customer to whom the card reader belongs when a bell signal is received at a card reader. Since it concerns access control, everything related to the assignment must also be done securely without compromising the stability and speed of the system. For this assignment, I need to continue working on an existing (C++) program for the card reader placed at an access point and the online panel where customers can see who entered and at what time. I have to write an application that works for both iOS and Android devices.","mainEntityOfPage":{"@type":"WebPage","@id":"https://maximvdw.be/publications/2016/thesis/"},"publisher":{"@type":"Organization","name":"maximvdw.be"},"award":"Best Bachelor Thesis (Erasmushogeschool Brussel)","image":"/publications/2016/thesis.png"}</script>
+
 
     </section>
 
@@ -739,27 +698,16 @@
 </footer>
 
 
-    <!-- Site-wide BreadcrumbList (JSON-LD) - excluded on homepage -->
+    <!-- Site-wide BreadcrumbList (JSON-LD), path-aware; excluded on homepage and about -->
     
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://maximvdw.be/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Bachelor thesis: eID IO - Applicatie besturing"
-        }
-      ]
-    }
-    </script>
+    
+    
+    
+    
+    
+    
+    
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://maximvdw.be/"},{"@type":"ListItem","position":2,"name":"Publications","item":"https://maximvdw.be/publications/"},{"@type":"ListItem","position":3,"name":"Bachelor thesis: eID IO - Applicatie besturing"}]}</script>
     
   </body>
 </html>

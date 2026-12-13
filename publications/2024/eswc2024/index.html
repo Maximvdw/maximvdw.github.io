@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Allow Google Discover (and other platforms) to show large preview images -->
+    <meta name="robots" content="max-image-preview:large">
 
     <title>FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers | Maxim Van de Wynckel</title>
 
@@ -37,9 +39,11 @@
         <meta name="keywords" content="maxim van de wynckel, researcher, indoor positioning, navigation systems, interoperability, linked data, semantic web, location-based services">
     
 
-    <!-- Language alternates (hreflang) -->
-    <link rel="alternate" hreflang="en" href="https://maximvdw.be/">
-    <link rel="alternate" hreflang="x-default" href="https://maximvdw.be/">
+    <!-- Language alternates: only for publications that have language variants
+         (the site itself is single-language English; wrong sitewide hreflang
+         pointing at the homepage was removed) -->
+    
+    
 
     <!-- Resource hints for third-party CDNs -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
@@ -48,7 +52,7 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
     <!-- Preload main stylesheet -->
-    <link rel="preload" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00" as="style">
+    <link rel="preload" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00" as="style">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700%7CSource+Code+Pro:400,700&display=swap" rel="stylesheet">
@@ -56,7 +60,7 @@
     <!-- Academicons (single source - jsDelivr CDN) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
     
-    <link rel="stylesheet" href="/css/main.css?version=2026-12-02T17:45:02.880+00:00">
+    <link rel="stylesheet" href="/css/main.css?version=2026-12-13T15:56:50.351+00:00">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link type="application/atom+xml" rel="alternate" href="https://maximvdw.be/feed.xml" title="" >
@@ -485,77 +489,16 @@ can utilise this information.</p>
 </div>
 <script src="/scripts/publications.js"></script>
 
-<!-- ScholarlyArticle Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ScholarlyArticle",
-  "headline": "FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers",
-  "description": "Van de Wynckel, M., Valadez, I., &amp; Signer, B. (2024). FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers. Proceedings of The Semantic Web (ESWC 2024), 235–250....",
-  "datePublished": "2024-05-19T00:00:00Z",
-  "author": [
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Maxim Van de Wynckel"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Isaac Valadez"
-    }
-    ,
-    {
-      "@type": "Person",
-      "name": "Beat Signer"
-    }
-    
-  ],
-  
-  "image": "/publications/2024/fidmark-thumb.png",
-  "articleBody": "Van de Wynckel, M., Valadez, I., &amp; Signer, B. (2024). FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers. Proceedings of The Semantic Web (ESWC 2024), 235–250. https://doi.org/10.1007/978-3-031-60635-9_14
-",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://maximvdw.be/publications/2024/eswc2024/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "maximvdw.be"
-  }
-}
-</script>
+<!-- ScholarlyArticle Structured Data (JSON-LD, built as an object and dumped so it is always valid JSON) -->
 
-<!-- BreadcrumbList Structured Data (JSON-LD) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://maximvdw.be/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Publications",
-      "item": "https://maximvdw.be/publications/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers"
-    }
-  ]
-}
-</script>
+
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers","description":"Van de Wynckel, M., Valadez, I., & Signer, B. (2024). FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers. Proceedings of The Semantic Web (ESWC 2024), 235–250....","datePublished":"2024-05-19T00:00:00Z","author":[{"@type":"Person","name":"Maxim Van de Wynckel"},{"@type":"Person","name":"Isaac Valadez"},{"@type":"Person","name":"Beat Signer"}],"articleBody":"Fiducial markers are visual objects that can be placed in the field of view of an imaging sensor to determine its position and orientation, and subsequently the scale and position of other objects within the same field of view. They are used in a wide variety of applications ranging from medical applications to augmented reality (AR) solutions where they are applied to determine the location of an AR headset. Despite the wide range of different marker types with their advantages for specific use cases, there exists no standard to decide which marker to best use in which situation. This leads to proprietary AR solutions that rely on a predefined set of marker and pose detection algorithms, preventing interoperability between AR applications. We propose the FidMark fiducial marker ontology, classifying and describing the different markers available for computer vision and augmented reality along with their spatial position and orientation. Our proposed ontology also describes the...","mainEntityOfPage":{"@type":"WebPage","@id":"https://maximvdw.be/publications/2024/eswc2024/"},"publisher":{"@type":"Organization","name":"maximvdw.be"},"image":"/publications/2024/fidmark-thumb.png"}</script>
+
 
     </section>
 
@@ -580,27 +523,16 @@ can utilise this information.</p>
 </footer>
 
 
-    <!-- Site-wide BreadcrumbList (JSON-LD) - excluded on homepage -->
+    <!-- Site-wide BreadcrumbList (JSON-LD), path-aware; excluded on homepage and about -->
     
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://maximvdw.be/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers"
-        }
-      ]
-    }
-    </script>
+    
+    
+    
+    
+    
+    
+    
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://maximvdw.be/"},{"@type":"ListItem","position":2,"name":"Publications","item":"https://maximvdw.be/publications/"},{"@type":"ListItem","position":3,"name":"FidMark: A Fiducial Marker Ontology for Semantically Describing Visual Markers"}]}</script>
     
   </body>
 </html>
